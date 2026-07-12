@@ -1,16 +1,18 @@
-## Hi there 👋
+Hi 👋 I'm Karthi
 
-<!--
-**Karthi-Tech-2005/Karthi-Tech-2005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Information Technology
 
-Here are some ideas to get you started:
+💻 Java Backend Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Skills
+• Java
+• Spring Boot
+• MySQL
+• Git & GitHub
+
+📚 Currently Learning
+• REST APIs
+• DSA
+• AWS
+
+📫 Open to Software Engineer Opportunities
