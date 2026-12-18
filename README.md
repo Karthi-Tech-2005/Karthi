@@ -1,124 +1,76 @@
-Hi, I'm Karthikeyan G 👋
+# Hi, I'm Karthikeyan 👋
 
-Java Full-Stack Developer | Spring Boot | REST APIs | MySQL
+### Full Stack Developer | Information Technology Graduate
 
-I’m an Information Technology graduate focused on building practical web applications and backend services. I enjoy developing with Java and Spring Boot, designing REST APIs, working with relational databases, and creating responsive user interfaces.
+I build web applications across the frontend, backend, and database layers. I enjoy creating responsive interfaces, REST APIs, and practical full-stack projects.
 
-- 🎓 B.Tech in Information Technology — Rajiv Gandhi College of Engineering and Technology
-- ☕ Focused on Java, Spring Boot, backend development, and full-stack engineering
-- 🧩 Interested in object-oriented programming, data structures, and problem-solving
-- 🛠️ Building projects involving authentication, database integration, and web application development
-- 📍 Puducherry, India
-- 💼 Open to entry-level Java Full-Stack Developer opportunities
+- 🎓 B.Tech in Information Technology — CGPA: 8.5
+- 💼 Full Stack Developer Intern at Zetlan Technology
+- 🌱 Interested in full-stack and software development opportunities
+- 📫 Email: [karthiit2005@gmail.com](mailto:karthiit2005@gmail.com)
 
----
+## Technical Skills
 
-🧰 Technical Skills
+**Languages:** Java, Python, JavaScript  
+**Frontend:** React.js, HTML5, CSS3, Bootstrap, Tailwind CSS  
+**Backend:** Spring Boot, Node.js, FastAPI  
+**Databases:** MySQL, PostgreSQL, MongoDB  
+**Tools:** Git, GitHub, VS Code, IntelliJ IDEA, PyCharm  
+**Core concepts:** Object-oriented programming, data structures and algorithms, REST APIs
 
-Programming: Java, Python, JavaScript, SQL
+## Projects
 
-Frontend: HTML5, CSS3, Bootstrap, React.js
+### Online To-Do Application
+Full-stack task management application built with MongoDB, Express.js, React, and Node.js.
 
-Backend: Java, Spring Boot, Node.js, FastAPI, REST APIs
+- Create, edit, delete, and track tasks
+- Responsive React interface
+- REST APIs with persistent MongoDB storage
 
-Databases: MySQL, PostgreSQL, MongoDB
-
-Tools: Git, GitHub, VS Code, IntelliJ IDEA, PyCharm, Ubuntu
-
-Core Concepts: Object-Oriented Programming (OOP), Data Structures and Algorithms
-
----
-
-🚀 Featured Projects
-
-1. Online Voting System
-
-A web-based voting application developed with Java Spring Boot and MySQL.
+### Online Secure Voting System
+Voting application built with Java, Spring Boot, and MySQL.
 
 - Voter registration and login
-- Voter authentication and role-based access
 - Vote casting and election result management
-- REST API integration
+- REST APIs, input validation, and role-based authentication
 
-2. Blockchain-Enabled Authentication for Social Media Platforms
+### Online Vehicle Rental System
+Rental application built with Java, Spring Boot, HTML, CSS, JavaScript, and MySQL.
 
-An academic project exploring blockchain-based identity validation and authentication.
+- Customer registration and login
+- Vehicle search, availability checks, and booking workflows
+- APIs and database structures for customers, vehicles, and bookings
 
-- Java Spring Boot backend
-- MySQL database integration
-- Hashing-based validation concepts
-- Blockchain-enabled authentication approach
+### Online Secure Chatting System
+Authentication project built with Java, Spring Boot, and MySQL.
 
-3. Vehicle Rental System
+- User registration and login
+- Password hashing and blockchain-based identity validation
+- REST APIs for authentication and identity workflows
 
-A vehicle rental application developed using Java Spring Boot and MySQL.
+### Personal Portfolio
+Responsive portfolio website built with HTML, CSS, and JavaScript, deployed on Netlify.
 
-- Vehicle search and booking workflows
-- Database-backed application functionality
-- Role-based access
+## Problem Solving
 
-4. Personal Portfolio Website
+- **LeetCode:** Practice with Java and Python, including arrays, strings, searching, sorting, and data structures.
+- **HackerRank:** Programming challenges and SQL exercises.
 
-A responsive personal website presenting my skills, projects, education, and contact information.
+## Publication
 
-- HTML5, CSS3, and JavaScript
-- Responsive layout
-- Portfolio and resume sections
+**Online Secure Chatting System**  
+Published in IJIRT (International Journal of Innovative Research in Technology), April 2026. Presented at the International Conference on Emerging Trends in Artificial Intelligence and Blockchain Technology.
 
-Repository links:
+## Education
 
-- "Portfolio Repository" (https://github.com/Karthi-Tech-2005/Portfolio)
-- "Travelia Repository" (https://github.com/Karthi-Tech-2005/Travelia)
+**B.Tech in Information Technology**  
+Rajiv Gandhi College of Engineering and Technology, Puducherry · 2023–2026 · CGPA: 8.5
 
-5. Travelia — Travel Booking Website
+**Diploma in Information Technology**  
+Motilal Nehru Government Polytechnic College, Puducherry · 2020–2023 · CGPA: 7.9
 
-A frontend travel-booking website built with HTML and CSS.
+## Connect With Me
 
-- Destination and travel-package sections
-- Reservation form and booking summary interface
-- Responsive layout elements and CSS animations
-
----
-
-🎓 Education
-
-Bachelor of Technology — Information Technology
-Rajiv Gandhi College of Engineering and Technology
-2023–2026
-
-Diploma — Information Technology
-Motilal Nehru Government Polytechnic College
-2020–2023
-
----
-
-📜 Certifications & Achievements
-
-- Java Programming
-- Python Programming
-- MySQL Database
-- NCKIA 2K25 — Project Paper Presentation
-- National Level Workshop — Generative AI on AWS
-- Presented research on Blockchain-Enabled Authentication for Social Media Platform at an International Conference on Emerging Trends in AI and Blockchain Technology
-- Research publication in IJIRT, April 2026
-
----
-
-🤝 Connect With Me
-
-- Portfolio: "karthi-portfolio-website.netlify.app" (https://karthi-portfolio-website.netlify.app)
-- LinkedIn: "linkedin.com/in/karthi-keyan2005" (https://www.linkedin.com/in/karthi-keyan2005)
-- GitHub: "github.com/Karthi-Tech-2005" (https://github.com/Karthi-Tech-2005)
-- Email: "karthiit2005@gmail.com" (mailto:karthiit2005@gmail.com)
-
----
-
-📊 GitHub Statistics
-
-"GitHub Stats" (https://github-readme-stats.vercel.app/api?username=Karthi-Tech-2005&show_icons=true&theme=default&hide_border=true)
-
-"Top Languages" (https://github-readme-stats.vercel.app/api/top-langs/?username=Karthi-Tech-2005&layout=compact&theme=default&hide_border=true)
-
----
-
-Building practical software, strengthening my engineering skills, and growing as a Java Full-Stack Developer.
+- GitHub: [Karthi-Tech-2005](https://github.com/Karthi-Tech-2005)
+- LinkedIn: [Add your LinkedIn profile URL](https://www.linkedin.com/)
+- Email: [karthiit2005@gmail.com](mailto:karthiit2005@gmail.com)
