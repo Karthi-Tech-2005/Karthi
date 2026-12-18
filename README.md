@@ -72,5 +72,5 @@ Motilal Nehru Government Polytechnic College, Puducherry · 2020–2023 · CGPA:
 ## Connect With Me
 
 - GitHub: [Karthi-Tech-2005](https://github.com/Karthi-Tech-2005)
-- LinkedIn: [Add your LinkedIn profile URL](https://www.linkedin.com/)
+- LinkedIn: [Karthi-Keyan-2005](https://www.linkedin.com/in/karthi-keyan2005 )
 - Email: [karthiit2005@gmail.com](mailto:karthiit2005@gmail.com)
